@@ -1,0 +1,10 @@
+# Distribution files belong on a release, never in the source tree.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/RELEASING.md
+!/RELEASE_TEMPLATE.md
+!/tools/
+!/tools/release.mjs
+!/tools/release.test.mjs
