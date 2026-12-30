@@ -1,6 +1,14 @@
-# Goze 桌面版更新
+# Goze 桌面版
 
-Windows x64 和 Apple Silicon Mac 共用这个更新仓库。请在 [发行版列表](https://github.com/goze0830/goze-releases/releases) 查看已发布的版本、更新说明和安装包。如果列表为空，当前没有可公开下载的版本。
+Goze 把多个独立的 Linux 工作环境放在同一个桌面工作台里。你可以按项目创建分身，在各自的环境中打开浏览器、使用终端、管理项目文件，切换项目时保留各自的工作进度。
+
+## Goze 0.3.4 · Windows x64 公开测试版
+
+[查看测试说明与安装要求](https://github.com/goze0830/goze-releases/releases/tag/v0.3.4-beta.1) · [下载 Windows 安装包（414 MiB）](https://github.com/goze0830/goze-releases/releases/download/v0.3.4-beta.1/Goze-0.3.4-windows-amd64-setup.exe) · [所有版本](https://github.com/goze0830/goze-releases/releases)
+
+本次仅提供 Windows x64 版。需要 Windows 10 22H2 或 Windows 11、硬件虚拟化和 Windows 虚拟机监控程序平台。安装包尚无 Windows 发布者签名，请勿绕过系统安全提示。
+
+**试用提醒**　安装、升级、回退、网络隔离和卸载尚未完成独立实机验收。建议在可还原的测试电脑上全新安装，避免使用重要账号或数据。
 
 ## 选择安装包
 
@@ -19,7 +27,7 @@ Windows x64 和 Apple Silicon Mac 共用这个更新仓库。请在 [发行版�
 **Windows PowerShell**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Goze-0.3.3-windows-amd64-setup.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Goze-0.3.4-windows-amd64-setup.exe
 ```
 
 **macOS 终端**
